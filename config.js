@@ -4,7 +4,7 @@
 
 window.SP_CONFIG = {
   // GASのウェブアプリのURL（/exec で終わるもの）。この会社の管理用Googleアカウントで公開したもの
-  gasUrl: "ここにGASのウェブアプリのURLを貼る",
+  gasUrl: "https://script.google.com/macros/s/AKfycbxc1rR9N_wx-YKPzKqp8ks7hySA9HM6gE23XF0vzoSZwMcFQVC_mpgMgS2A2Jgbl0hNYg/exec",
 
   // 作る人の画面の「設定」→「使い方ガイドを開く」で開くページ（Notionのユーザーガイドを「Webで公開」したURL）。空ならメニューに出ない
   guideUrl: "",
